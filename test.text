@@ -1,0 +1,28 @@
+# this file is a piece of code in a test language
+# used as input to verify the parsers and such
+
+# this is a comment
+
+# expressions use reverse polish notation
+# no effect
+1 2 +
+
+# print is a function
+10 print
+
+# all four basic math operations
+# all values are actually f32
+1 2 + 3 4.0 * /
+
+# variable assignment is a statement
+x = 1 2 +
+
+# boolean operations result in either 1 (true) or +0 (false)
+y = x 1 >
+
+# loops are statements
+while x 0 >
+    x print
+    x = x 1 -
+end
+
